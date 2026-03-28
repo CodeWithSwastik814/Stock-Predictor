@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-03-23 11:59:34 UTC",
+  "ticker": "GC=F",
+  "close": 4393.5,
+  "rsi14": 20.04,
+  "macd": -94.52957472558046,
+  "stoch14": 25.98,
+  "rule_signal": "HOLD",
+  "ml_signal": "HOLD",
+  "confidence": {
+    "BUY": 0.0,
+    "HOLD": 1.0,
+    "SELL": 0.0
+  }
+}
